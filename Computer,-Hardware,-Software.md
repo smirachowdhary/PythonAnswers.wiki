@@ -10,4 +10,7 @@
 * Speaker makes you say input. 
 * Microphone responds back with output.
 # What is Software? Name them and provide examples?
-## Software tells the hardware what to do and how to do it. An operating system makes the software and hardware do its job. Browsers search the cloud to get info for the thing you search. There are all kind of applications that are designed for a specific thing to help you.
+## Software tells the hardware what to do and how to do it. 
+* An operating system makes the software and hardware do its job. 
+* Browsers search the cloud to get info for the thing you search. 
+* There are all kind of applications that are designed for a specific thing to help you.
