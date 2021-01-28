@@ -1,1 +1,4 @@
-Welcome to the Python Answers wiki!
+# Welcome to the Python Answers wiki!
+### Table of Content
+1. [Computer, Hardware, and Software](https://github.com/smirachowdhary/PythonAnswers/wiki/Computer,-Hardware,-Software)
+
