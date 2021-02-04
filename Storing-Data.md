@@ -1,0 +1,2 @@
+## Define how we store data on the computer?
+4.  We create a new folder, make new file (Word, PDF, Excel, PowerPoint, etc..) and save it in a folder. You can make folders into folders- there’s no end to that!
